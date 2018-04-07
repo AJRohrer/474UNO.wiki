@@ -9,6 +9,7 @@ Welcome to the 474UNO wiki!
 - create special cards
  
 2nd sprint
+
 Andrew and Darya to work on functionality
  - player turn
  - choose players in game (might be similar to player turn)
