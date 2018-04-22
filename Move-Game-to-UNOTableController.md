@@ -1,0 +1,1 @@
+We moved the functionality of Game into UNOTableController to be able to access the methods of all the other classes easier. Instead of writing methods in the Game class to access the methods in Deck for example. This makes the main game loop easier to put together. Game class is now deleted, please add methods to the controller moving forward.
